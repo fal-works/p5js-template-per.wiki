@@ -1,3 +1,3 @@
 ## Readme translations
 
-- Japanese
+- [Japanese](Readme-ja)
